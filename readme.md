@@ -1,5 +1,7 @@
 # AI Career Navigator
 
+To Check Out THe Live app: https://ai-career-navigator-1904.streamlit.app
+
 A career guidance tool for AI and Data students in Europe. You put in your skills and the country you want to work in, and it tells you which roles you realistically match, what skills you are still missing, and what salary range to expect.
 
 I built this because I am going through the same thing as a student at MDH Berlin. You spend years learning Python, SQL, machine learning — and then you have no idea where to actually apply that or what to expect when you get there.
